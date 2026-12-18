@@ -9,6 +9,16 @@ It tracks body movements via your webcam (or a YouTube video), counts reps, and 
 
 ---
 
+## About the Project
+
+VisionFit is a one-year team project with the **AI Club at Imam Abdulrahman Bin Faisal University**, under the club's **Innovation and Development Committee**.
+
+**My contribution (Faisal Bin Jahlan):** worked on model stability and improved the pose feedback and voice warnings.
+
+This repository is a fork of [Fadhlallah-Almohammed/VisionFit-AI](https://github.com/Fadhlallah-Almohammed/VisionFit-AI).
+
+---
+
 ## 📋 Prerequisites
 
 Before you start, make sure you have:
