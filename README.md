@@ -11,7 +11,7 @@ It tracks body movements via your webcam (or a YouTube video), counts reps, and 
 
 ## About the Project
 
-VisionFit is a one-year team project with the **AI Club at Imam Abdulrahman Bin Faisal University**, under the club's **Innovation and Development Committee**.
+VisionFit is a team project (November 2025 – June 2026, 2025–2026 academic year) with the **AI Club at Imam Abdulrahman Bin Faisal University**, under the club's **Innovation and Development Committee**.
 
 **My contribution (Faisal Bin Jahlan):** worked on model stability and improved the pose feedback and voice warnings.
 
